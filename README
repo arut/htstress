@@ -9,7 +9,7 @@ About
 htstress is used for benchmarking HTTP services
 on Linux. It's similar to Apache Benchmark (ab) 
 but provides multithreading support which is 
-essential in bechmarking highload services (>5K rps).
+essential in benchmarking highload services (>5K rps).
 
 Build
 *************************************************
@@ -32,8 +32,8 @@ cores in your CPU for best results.
 
 Comparison
 *************************************************
-Here's the result of running htstress on 8-core 
-machine benchmarking dummy NGINX page:
+Here's the result of running htstress on an 8-core 
+machine benchmarking a dummy NGINX page:
 
 ./htstress -n 10000 -c 100 -t 8 localhost:8087
 
